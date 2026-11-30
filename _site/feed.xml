@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://foathit.github.io/blog/feed.xml" rel="self" type="application/atom+xml" /><link href="https://foathit.github.io/blog/" rel="alternate" type="text/html" /><updated>2026-11-30T17:37:59+07:00</updated><id>https://foathit.github.io/blog/feed.xml</id><title type="html">Foathit</title><subtitle>Web exploitation research notes and technical write-ups.</subtitle><author><name>Foathit</name></author><entry><title type="html">Example Web Exploitation Report</title><link href="https://foathit.github.io/blog/example-web-report/" rel="alternate" type="text/html" title="Example Web Exploitation Report" /><published>2026-01-01T00:00:00+07:00</published><updated>2026-01-01T00:00:00+07:00</updated><id>https://foathit.github.io/blog/example-web-report</id><content type="html" xml:base="https://foathit.github.io/blog/example-web-report/"><![CDATA[<p>This placeholder validates the post layout, Markdown rendering, code blocks, and navigation.</p>
-
-<h2 id="scope">Scope</h2>
-
-<p>Replace this report with the first real Foathit publication before launch.</p>
-
-<div class="language-http highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nf">GET</span> <span class="nn">/example</span> <span class="k">HTTP</span><span class="o">/</span><span class="m">1.1</span>
-<span class="na">Host</span><span class="p">:</span> <span class="s">target.invalid</span>
-</code></pre></div></div>]]></content><author><name>Foathit</name></author><category term="web" /><category term="research" /><category term="methodology" /><summary type="html"><![CDATA[Placeholder report used to verify the publication layout.]]></summary></entry></feed>
