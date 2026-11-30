@@ -1,0 +1,30 @@
+title: Foathit
+description: Web exploitation research notes and technical write-ups.
+url: https://foathit.github.io
+baseurl: /blog
+author:
+  name: Foathit
+  url: https://github.com/foathit
+permalink: /:title/
+markdown: kramdown
+highlighter: rouge
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
+  - jekyll-paginate
+paginate: 6
+paginate_path: /page/:num/
+giscus:
+  enabled: true
+  repo: foathit/blog
+  repo_id: ""
+  category: ""
+  category_id: ""
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor
+  - .bundle
+  - _site

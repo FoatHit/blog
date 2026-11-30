@@ -1,0 +1,12 @@
+---
+layout: default
+---
+<section class="hero">
+  <p class="prompt">&gt; INITIALIZING RESEARCH LOG . OK</p>
+  <p class="eyebrow">Security research · web exploitation</p>
+  <h1>Foathit</h1>
+  <p class="lede">Web exploitation research, vulnerability analysis, and technical notes. Reproduce, trace, prove.</p>
+  <p class="links"><a href="{{ '/archive/' | relative_url }}">[ read reports ]</a> <a href="https://github.com/foathit">[ github ]</a> <a href="{{ '/about/' | relative_url }}">[ about ]</a></p>
+</section>
+<section class="section-heading"><span>// after-action reports</span><a href="{{ '/search/' | relative_url }}">search</a></section>
+<div class="post-list">{% for post in site.posts limit:6 %}{% include post-card.html post=post %}{% else %}<p class="muted">No reports published yet.</p>{% endfor %}</div>

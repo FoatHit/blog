@@ -1,0 +1,13 @@
+@import "variables";
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: $bg; color: $text; font: 16px/1.7 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+a { color: $text; text-decoration-color: $accent; text-underline-offset: .2em; }
+a:hover, a:focus { color: $accent; }
+.skip-link { position: absolute; left: -999px; }
+.skip-link:focus { left: 1rem; top: 1rem; z-index: 2; background: $accent; color: $bg; padding: .5rem; }
+.muted { color: $muted; }
+code, pre { background: $surface; }
+code { padding: .1em .3em; }
+pre { overflow-x: auto; padding: 1rem; border: 1px solid $border; }
+blockquote { border-left: 2px solid $accent; margin-left: 0; padding-left: 1rem; color: $muted; }

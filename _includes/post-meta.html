@@ -1,0 +1,1 @@
+<p class="post-meta"><time datetime="{{ include.post.date | date_to_xmlschema }}">{{ include.post.date | date: '%Y-%m-%d' }}</time> · {% assign words = include.post.content | number_of_words %}{{ words | divided_by: 200 | plus: 1 }} min read</p>
