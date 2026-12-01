@@ -1,10 +1,10 @@
 title: Foathit
 description: Web exploitation research notes and technical write-ups.
-url: https://foathit-bk.github.io
+url: https://foathit.github.io
 baseurl: /blog
 author:
   name: Foathit
-  url: https://github.com/FoatHit-BK
+  url: https://github.com/FoatHit
 permalink: /:title/
 markdown: kramdown
 highlighter: rouge
@@ -17,7 +17,7 @@ paginate: 6
 paginate_path: /page/:num/
 giscus:
   enabled: true
-  repo: FoatHit-BK/blog
+  repo: FoatHit/blog
   repo_id: ""
   category: ""
   category_id: ""
