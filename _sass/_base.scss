@@ -1,7 +1,7 @@
 @import "variables";
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
-body { margin: 0; background: $bg; color: $text; font: 16px/1.7 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+body { margin: 0; background-color: $bg; background-image: linear-gradient(rgba(86,224,240,.025) 1px, transparent 1px), linear-gradient(90deg, rgba(86,224,240,.02) 1px, transparent 1px), repeating-linear-gradient(0deg, rgba(255,255,255,.018) 0, rgba(255,255,255,.018) 1px, transparent 1px, transparent 4px); background-size: 36px 36px, 36px 36px, 100% 4px; color: $text; font: 16px/1.7 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
 a { color: $text; text-decoration-color: $accent; text-underline-offset: .2em; }
 a:hover, a:focus { color: $accent; }
 .skip-link { position: absolute; left: -999px; }

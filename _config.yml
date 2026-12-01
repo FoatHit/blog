@@ -17,7 +17,7 @@ paginate: 6
 paginate_path: /page/:num/
 giscus:
   enabled: true
-  repo: FoatHit/blog
+  repo: foathit/blog
   repo_id: ""
   category: ""
   category_id: ""
@@ -28,4 +28,3 @@ exclude:
   - vendor
   - .bundle
   - _site
-  
