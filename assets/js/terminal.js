@@ -3,15 +3,15 @@
   if (!term) return;
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const lines = [
-    ['prompt', 'foathit@ops:~$ ', './identify --operator'],
+    ['prompt', 'foathit@blog:~$ ', './identify --operator'],
     ['ok', '', '[+] operator authenticated — Foathit'],
     ['dim', '', '[+] focus: web exploitation research'],
     ['', '', ''],
-    ['prompt', 'foathit@ops:~$ ', 'cat ROE.txt'],
+    ['prompt', 'foathit@blog:~$ ', 'cat ROE.txt'],
     ['warn', '', '[!] lab-only targets — zero production impact'],
     ['warn', '', '[!] responsible disclosure only'],
     ['', '', ''],
-    ['prompt', 'foathit@ops:~$ ', './blog --status'],
+    ['prompt', 'foathit@blog:~$ ', './blog --status'],
     ['ok', '', '✔ ACTIVE — reports available below']
   ];
   const render = () => lines.forEach(([kind, prefix, text]) => {
@@ -26,7 +26,7 @@
     if (row >= lines.length) {
       const end = document.createElement('div');
       end.className = 'term-prompt';
-      end.textContent = 'foathit@ops:~$ ';
+      end.textContent = 'foathit@blog:~$ ';
       term.append(end);
       return;
     }
