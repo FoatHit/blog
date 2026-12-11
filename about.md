@@ -4,6 +4,6 @@ title: About
 permalink: /about/
 ---
 
-Foathit publishes practical web exploitation research, vulnerability analysis, and reproducible technical notes.
+I'm a security researcher
 
 Findings are documented responsibly. Proof follows impact; remediation follows root cause.

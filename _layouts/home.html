@@ -9,9 +9,9 @@ layout: default
   </div>
 
   <div class="hero-copy">
-    <p class="eyebrow">// security research · responsible disclosure</p>
-    <h1>Web exploitation.<br><span>Evidence-led research.</span></h1>
-    <p class="lede">Research notes on web vulnerabilities, root-cause analysis, and technical security. Reproduce the issue, trace the cause, and document the impact clearly.</p>
+    <p class="eyebrow"></p>
+    <h1>Curious<br><span>Honest</span></h1><br><h1>Devious</h1>
+    <p class="lede">Web exploitation, CVE root-cause analysis and malware internals</p>
     <div class="hero-actions">
       <a class="button button-primary" href="#reports">[ latest reports ]</a>
       <a class="button" href="{{ site.author.url }}">github.com/FoatHit</a>
@@ -28,7 +28,7 @@ layout: default
 </section>
 
 <section id="reports" aria-labelledby="reports-heading">
-  <div class="section-heading"><h2 id="reports-heading">// after-action reports</h2><span class="section-rule" aria-hidden="true"></span><a href="{{ '/archive/' | relative_url }}">view archive →</a></div>
+  <div class="section-heading"><h2 id="reports-heading"></h2><span class="section-rule" aria-hidden="true"></span><a href="{{ '/archive/' | relative_url }}">view archive →</a></div>
   <div class="post-list">{% for post in site.posts limit:6 %}{% include post-card.html post=post %}{% else %}<p class="muted">No reports published yet.</p>{% endfor %}</div>
 </section>
 
