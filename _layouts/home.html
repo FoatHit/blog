@@ -2,16 +2,34 @@
 layout: default
 ---
 <section class="hero">
-  <div id="ops-term" class="terminal-panel" aria-label="Foathit operator console">
-    <noscript><p class="term-ok">[+] operator authenticated — Foathit</p><p class="term-dim">[+] focus: web exploitation research</p></noscript>
+  <div class="hero-symbols" aria-hidden="true">
+    <img class="hero-symbol symbol-eye" src="{{ '/assets/images/eye-of-horus.webp' | relative_url }}" alt="" fetchpriority="high">
+    <img class="hero-symbol symbol-feather" src="{{ '/assets/images/golden-feather.webp' | relative_url }}" alt="" loading="lazy">
+    <img class="hero-symbol symbol-ankh" src="{{ '/assets/images/gold-ankh.webp' | relative_url }}" alt="" loading="lazy">
   </div>
+
   <div class="hero-copy">
-    <p class="eyebrow">// public research log</p>
-    <h1>Foathit</h1>
-    <p class="lede">Web exploitation research, vulnerability analysis, and technical notes. Reproduce, trace, prove.</p>
-    <p class="links"><a href="{{ '/archive/' | relative_url }}">[ read reports ]</a> <a href="https://github.com/foathit">[ github ]</a> <a href="{{ '/about/' | relative_url }}">[ about ]</a></p>
+    <p class="eyebrow">// security research · responsible disclosure</p>
+    <h1>Web exploitation.<br><span>Evidence-led research.</span></h1>
+    <p class="lede">Research notes on web vulnerabilities, root-cause analysis, and technical security. Reproduce the issue, trace the cause, and document the impact clearly.</p>
+    <div class="hero-actions">
+      <a class="button button-primary" href="#reports">[ latest reports ]</a>
+      <a class="button" href="{{ site.author.url }}">github.com/FoatHit</a>
+    </div>
+    <p class="hero-note">Foathit · public research log · findings responsibly disclosed</p>
+  </div>
+
+  <div class="terminal-window">
+    <div class="terminal-titlebar" aria-hidden="true"><i class="window-dot"></i><i class="window-dot"></i><i class="window-dot"></i><span>foathit@ops — console</span></div>
+    <div id="ops-term" class="terminal-panel" role="region" aria-label="Foathit operator console">
+      <noscript><p class="term-ok">[+] operator authenticated — Foathit</p><p class="term-dim">[+] focus: web exploitation research</p></noscript>
+    </div>
   </div>
 </section>
-<section class="section-heading"><span>// after-action reports</span><a href="{{ '/search/' | relative_url }}">[ / ] search</a></section>
-<div class="post-list">{% for post in site.posts limit:6 %}{% include post-card.html post=post %}{% else %}<p class="muted">No reports published yet.</p>{% endfor %}</div>
+
+<section id="reports" aria-labelledby="reports-heading">
+  <div class="section-heading"><h2 id="reports-heading">// after-action reports</h2><span class="section-rule" aria-hidden="true"></span><a href="{{ '/archive/' | relative_url }}">view archive →</a></div>
+  <div class="post-list">{% for post in site.posts limit:6 %}{% include post-card.html post=post %}{% else %}<p class="muted">No reports published yet.</p>{% endfor %}</div>
+</section>
+
 <script src="{{ '/assets/js/terminal.js' | relative_url }}" defer></script>

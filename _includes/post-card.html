@@ -1,1 +1,10 @@
-<article class="post-card"><p class="post-meta"><time datetime="{{ include.post.date | date_to_xmlschema }}">{{ include.post.date | date: '%Y-%m-%d' }}</time> · {{ include.post.categories | join: ' · ' }}</p><h2><a href="{{ include.post.url | relative_url }}">{{ include.post.title }}</a></h2><p>{{ include.post.description }}</p><p class="tags">{% for tag in include.post.tags %}<span>#{{ tag }}</span>{% endfor %}</p><a class="read-more" href="{{ include.post.url | relative_url }}">open report →</a></article>
+<article class="post-card">
+  <div class="post-card-top">
+    {% include post-meta.html post=include.post %}
+    <span class="post-mark" aria-hidden="true">↗</span>
+  </div>
+  <h2><a href="{{ include.post.url | relative_url }}">{{ include.post.title }}</a></h2>
+  {% if include.post.description %}<p>{{ include.post.description }}</p>{% endif %}
+  {% if include.post.tags %}<ul class="tag-list" aria-label="Tags">{% for tag in include.post.tags %}<li><a href="{{ '/tags/' | relative_url }}#{{ tag | slugify }}">{{ tag }}</a></li>{% endfor %}</ul>{% endif %}
+  <a class="read-more" href="{{ include.post.url | relative_url }}">open report <span aria-hidden="true">→</span></a>
+</article>

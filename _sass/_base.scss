@@ -1,13 +1,106 @@
 @import "variables";
+
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body { margin: 0; background-color: $bg; background-image: linear-gradient(rgba(86,224,240,.025) 1px, transparent 1px), linear-gradient(90deg, rgba(86,224,240,.02) 1px, transparent 1px), repeating-linear-gradient(0deg, rgba(255,255,255,.018) 0, rgba(255,255,255,.018) 1px, transparent 1px, transparent 4px); background-size: 36px 36px, 36px 36px, 100% 4px; color: $text; font: 16px/1.7 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
-a { color: $text; text-decoration-color: $accent; text-underline-offset: .2em; }
-a:hover, a:focus { color: $accent; }
-.skip-link { position: absolute; left: -999px; }
-.skip-link:focus { left: 1rem; top: 1rem; z-index: 2; background: $accent; color: $bg; padding: .5rem; }
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  overflow-x: hidden;
+  color: $text;
+  background-color: $bg;
+  background-image:
+    radial-gradient(ellipse at 84% 24%, rgba(153, 104, 28, .14), transparent 38%),
+    linear-gradient(rgba(221, 178, 88, .035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(221, 178, 88, .035) 1px, transparent 1px);
+  background-size: auto, 44px 44px, 44px 44px;
+  font: 16px/1.7 Inter, "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+body::before {
+  position: fixed;
+  z-index: 20;
+  inset: 0;
+  pointer-events: none;
+  content: "";
+  opacity: .12;
+  background: repeating-linear-gradient(0deg, rgba(255, 255, 255, .1) 0, rgba(255, 255, 255, .1) 1px, transparent 1px, transparent 4px);
+}
+
+::selection { color: $bg; background: $accent; }
+
+a {
+  color: $text;
+  text-decoration-color: rgba(228, 184, 79, .55);
+  text-underline-offset: .22em;
+  transition: color .18s ease, border-color .18s ease, background-color .18s ease;
+}
+
+a:hover { color: $accent; }
+
+a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visible {
+  outline: 2px solid $accent;
+  outline-offset: 4px;
+}
+
+button, input { font: inherit; }
+
+.skip-link {
+  position: fixed;
+  z-index: 30;
+  top: .75rem;
+  left: .75rem;
+  transform: translateY(-160%);
+  padding: .65rem .9rem;
+  border-radius: .5rem;
+  color: $bg;
+  background: $accent;
+  text-decoration: none;
+}
+
+.skip-link:focus { transform: translateY(0); }
 .muted { color: $muted; }
-code, pre { background: $surface; }
-code { padding: .1em .3em; }
-pre { overflow-x: auto; padding: 1rem; border: 1px solid $border; }
-blockquote { border-left: 2px solid $accent; margin-left: 0; padding-left: 1rem; color: $muted; }
+
+code, pre {
+  color: #f6dda0;
+  background: rgba(67, 48, 16, .52);
+  font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+}
+
+code {
+  padding: .12em .34em;
+  border: 1px solid rgba(228, 184, 79, .16);
+  border-radius: .35em;
+  font-size: .88em;
+}
+
+pre {
+  overflow-x: auto;
+  padding: 1.1rem 1.2rem;
+  border: 1px solid $border;
+  border-radius: .85rem;
+  line-height: 1.65;
+  tab-size: 2;
+}
+
+pre code { padding: 0; border: 0; background: transparent; font-size: .9em; }
+
+blockquote {
+  margin: 1.6rem 0;
+  padding: .35rem 0 .35rem 1.15rem;
+  border-left: 2px solid $accent;
+  color: $muted;
+}
+
+img, video { max-width: 100%; height: auto; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
